@@ -80,3 +80,10 @@ relevante e essencial para a gestão e o crescimento desses negócios.
 
 # Em quais Plataformas será lançado?
 Android e IOS
+
+# Participantes
+38249774 - Marcello Bonifácio Klampfl
+38203235 - Luiz Augusto Santos Gumz
+37280571 - Camilli Frigeri Feliz
+37942077 - Victor Araujo de Oliveira 037942077
+38206706 - Warley Neto

@@ -82,8 +82,9 @@ relevante e essencial para a gestão e o crescimento desses negócios.
 Android e IOS
 
 # Participantes
-38249774 - Marcello Bonifácio Klampfl
-38203235 - Luiz Augusto Santos Gumz
-37280571 - Camilli Frigeri Feliz
-37942077 - Victor Araujo de Oliveira 037942077
-38206706 - Warley Neto
+Marcello Bonifácio Klampfl 38249774
+Camilli Frigeri Feliz 37280571
+Victor Araujo de Oliveira 037942077
+Warley neto 38206706
+Eduardo Maia de Alvarenga 37354337
+Julia Gabriele Largura 38254603

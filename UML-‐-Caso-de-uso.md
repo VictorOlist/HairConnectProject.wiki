@@ -122,9 +122,8 @@
 | Pós Condição de Falha  | O compromisso não é adicionado, editado ou cancelado devido a erros no sistema ou conflitos de horário. O sistema exibe uma mensagem de erro apropriada e sugere ações corretivas. Nenhuma notificação é enviada ao cliente se a operação falhar.|
 | Atores Principais | Barbeiro |
 | Atores Secundários  | Cliente |
-| Gatilho  | O barbeiro acessa a funcionalidade de gerenciamento de agenda no aplicativo para adicionar, editar ou cancelar um compromisso.
- |
-| Casos Incluídos  | -UC004.1: Visualizar Agenda
+| Gatilho  | O barbeiro acessa a funcionalidade de gerenciamento de agenda no aplicativo para adicionar, editar ou cancelar um compromisso.|
+| Casos Incluídos  | UC004.1: Visualizar Agenda
 UC004.2: Adicionar Compromisso
 UC004.3: Editar Compromisso
 UC004.4: Cancelar Compromisso

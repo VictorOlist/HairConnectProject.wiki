@@ -4,7 +4,7 @@
 
 
 | CAMPO  | DESCRIÇÃO |
-| ------------- | ------------- |
+| :-------------: | :------------- |
 | Requisitos Relacionados  | Requisito RS01|
 | Descrição Detalhada  | Este caso de uso descreve o processo pelo qual um cliente autenticado pode agendar um serviço com um barbeiro através do aplicativo.|
 | Pré-Condições  | O cliente está autenticado no aplicativo.|
@@ -18,7 +18,7 @@
 ## Fluxo Principal: O local para descrever cada um dos passos importantes na execução normal de um caso de uso
 
 | PASSO  | AÇÃO |
-| ------------- | ------------- |
+| :-------------: | :------------- |
 | 1 | O cliente seleciona a opção para agendar um serviço|
 | 2 | O sistema exibe uma lista de barbeiros disponíveis|
 | 3 | O cliente escolhe o barbeiro.|
@@ -32,7 +32,7 @@
 ## Fluxo Alternativo: Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal.
 
 | PASSO  | AÇÃO |
-| ------------- | ------------- |
+| :-------------: | :------------- |
 | 6.1 | O Sistema verifica a disponibilidade dos barbeiros. |
 | 6.2 | O Sistema identifica que os barbeiros estão indisponíveis para o horário selecionado. |
 | 6.3 | O Sistema exibe uma mensagem informando ao cliente que os barbeiros não estão disponíveis para o horário selecionado e sugere que o cliente escolha outro horário ou tente novamente mais tarde. |
@@ -106,7 +106,7 @@
 ## Fluxo Alternativo: Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal.
 
 | PASSO  | AÇÃO |
-| ------------- | ------------- |
+| :-------------: | :------------- |
 | 2.1 | Se o usuário tentar cadastrar um barbeiro com um nome que já está em uso, o sistema exibe uma mensagem de erro e solicita que um nome diferente seja escolhido.|
 | 2.2 | Se o usuário deixar campos obrigatórios em branco, o sistema destaca esses campos e solicita que sejam preenchidos antes de prosseguir com o cadastro.|
 | 2.3 | Se o usuário carregar uma foto com tamanho ou formato inadequado, o sistema exibe uma mensagem de erro e solicita que o usuário carregue uma imagem válida.|
@@ -123,11 +123,7 @@
 | Atores Principais | Barbeiro |
 | Atores Secundários  | Cliente |
 | Gatilho  | O barbeiro acessa a funcionalidade de gerenciamento de agenda no aplicativo para adicionar, editar ou cancelar um compromisso.|
-| Casos Incluídos  | UC004.1: Visualizar Agenda
-UC004.2: Adicionar Compromisso
-UC004.3: Editar Compromisso
-UC004.4: Cancelar Compromisso
-UC004.5: Enviar Notificação de Lembrete|
+| Casos Incluídos  | UC004.1: Visualizar Agenda UC004.2: Adicionar Compromisso UC004.3: Editar Compromisso UC004.4: Cancelar Compromisso UC004.5: Enviar Notificação de Lembrete|
 
 ## Fluxo Principal: O local para descrever cada um dos passos importantes na execução normal de um caso de uso
 
@@ -160,9 +156,7 @@ UC004.5: Enviar Notificação de Lembrete|
 | Descrição Detalhada  | Este caso de uso define a questão de pagamento do serviço, seja ele relacionado ao corte de cabelo ou qualquer outro serviço contrato na agenda e realizado na barbearia.|
 | Pré-Condições  | É necessário que tenha sido agendado um horário com um barbeiro e seja realizado o serviço.|
 | Pós Condições de Sucesso | O pagamento é realizado e o sistema exibe a mensagem de pagamento concluído com sucesso. Assim finalizando a requisição de um serviço.|
-| Pós Condição de Falha  | SO sistema exibirá uma mensagem de erro no pagamento
-Será solicitado uma nova tentativa 
-Caso falhe muitas vezes, o sistema recomenda o encerramento dessa solicitação de serviço.|
+| Pós Condição de Falha  | 1 - O sistema exibirá uma mensagem de erro no pagamento 2-  Será solicitado uma nova tentativa Caso falhe muitas vezes, o sistema recomenda o encerramento dessa solicitação de serviço.|
 | Atores Principais | Cliente|
 | Atores Secundários  | Barbeiro|
 | Gatilho  | Ter sido realizado o agendamento.|
@@ -193,48 +187,43 @@ Caso falhe muitas vezes, o sistema recomenda o encerramento dessa solicitação 
 | CAMPO  | DESCRIÇÃO |
 | ------------- | ------------- |
 | Requisitos Relacionados  | Requisito RS01|
-| Descrição Detalhada  | O caso de uso UC002 descreve o processo pelo qual um usuário do sistema Hair Connect pode avaliar o serviço de uma barbearia após a conclusão de um agendamento. Esse processo inclui a atribuição de uma nota, a redação de comentários e a submissão dessa avaliação, que ficará visível para outros usuários do sistema.|
-| Pré-Condições  | O usuário deve estar autenticado no sistema Hair Connect. O usuário deve ter um agendamento concluído na barbearia que deseja avaliar. A barbearia deve estar registrada no sistema Hair Connect.|
-| Pós Condições de Sucesso | A avaliação é armazenada com sucesso no banco de dados. A média de avaliações da barbearia é atualizada. A nova avaliação é visível no perfil da barbearia para outros usuários.|
-| Pós Condição de Falha  | Se a avaliação não for armazenada devido a um erro no sistema, o usuário é notificado e a avaliação não é registrada. A média de avaliações da barbearia não é atualizada. Nenhuma nova avaliação é visível no perfil da barbearia.|
+| Descrição Detalhada  | Este caso de uso descreve o processo pelo qual um cliente pode visualizar as promoções e descontos disponíveis e aplicá-los em suas compras no sistema.|
+| Pré-Condições  | O cliente deve ter uma conta válida e estar logado no sistema.|
+| Pós Condições de Sucesso | O cliente aplica com sucesso o desconto ou promoção, e o sistema atualiza o preço final do serviço ou produto.|
+| Pós Condição de Falha  | O desconto ou promoção não é aplicado devido a um erro no sistema ou expiração da oferta.|
 | Atores Principais | Cliente|
-| Atores Secundários  | Barbeiro|
-| Gatilho  | O usuário acessa a seção de avaliações no sistema Hair Connect|
-| Casos Incluídos  | US007: Suporte ao Cliente|
+| Atores Secundários  | Sistema, Gerente de Marketing |
+| Gatilho  | O cliente acessa a seção de ‘Promoções e Descontos’ no sistema.|
+| Casos Incluídos  | UC005 - Pagamento de Serviço, UC006 - Suporte ao Cliente|
 
 ## Fluxo Principal: O local para descrever cada um dos passos importantes na execução normal de um caso de uso
 
 | PASSO  | AÇÃO |
 | ------------- | ------------- |
-| 1 | O usuário acessa a seção de avaliações no sistema Hair Connect|
-| 2 | O sistema verifica se o usuário está autenticado.|
-| 3 | O usuário seleciona a barbearia que deseja avaliar a partir da lista de agendamentos concluídos|
-| 4 | O usuário atribui uma nota ao serviço (em uma escala de 1 a 5 estrelas).|
-| 5 | O usuário escreve um comentário sobre o serviço prestado|
-| 6 | O usuário submete a avaliação.|
-| 7 | O sistema armazena a avaliação no banco de dados.|
-| 8 | O sistema atualiza a média de avaliações da barbearia com a nova nota.|
-| 9 | A avaliação é visível para outros usuários no perfil da barbearia.|
+| 1 | O cliente acessa o sistema e entra em sua conta.|
+| 2 | O cliente navega até a seção de ‘Promoções e Descontos’.|
+| 3 | O sistema exibe as promoções e descontos atuais.|
+| 4 | O cliente seleciona a promoção ou desconto que deseja aplicar.|
+| 5 | O cliente adiciona o serviço ou produto ao carrinho de compras.|
+| 6 | O sistema aplica o desconto ou promoção ao preço final.|
+| 7 | O cliente procede ao pagamento com o preço já atualizado.|
+| 8 | O sistema confirma a aplicação do desconto e atualiza o pedido.|
+| 9 | O cliente recebe uma confirmação do pedido com o desconto aplicado.|
 
 ## Fluxo Alternativo: Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal.
 
 | PASSO  | AÇÃO |
 | ------------- | ------------- |
-| 6.1 | O Sistema verifica a disponibilidade dos barbeiros. |
-| 6.2 | O Sistema identifica que os barbeiros estão indisponíveis para o horário selecionado. |
-| 6.3 | O Sistema exibe uma mensagem informando ao cliente que os barbeiros não estão disponíveis para o horário selecionado e sugere que o cliente escolha outro horário ou tente novamente mais tarde. |
-| 6.4 | O Cliente pode optar por selecionar outro horário disponível ou sair do processo de agendamento |
+| 3.1 | Se o desconto ou promoção não for mais válido, o sistema informa o cliente e remove a oferta da lista. |
+| 3.2 | Se o cliente não for elegível para o desconto, o sistema informa sobre as condições necessárias. |
+| 3.3 | Se houver um erro ao aplicar o desconto, o sistema solicita que o cliente tente novamente ou entre em contato com o suporte. |
+| 3.4 | Se o cliente tentar aplicar mais de um desconto cumulativo, o sistema aplica apenas o desconto de maior valor e informa o cliente. |
 
 ## Caso 7
 
 | CAMPO  | DESCRIÇÃO |
 | ------------- | ------------- |
-| Requisitos Relacionados  | RF1: O sistema deve permitir que o cliente visualize uma lista de barbeiros e cabeleireiros.
-RF2: O sistema deve exibir a localização dos profissionais no mapa.
-RF3: O sistema deve permitir que o cliente visualize um portfólio de trabalhos realizados.
-RF4: O sistema deve permitir que o cliente agende, cancele e altere horários.
-RF5: O sistema deve enviar confirmações e notificações de agendamentos.
-RF6: O sistema deve oferecer suporte ao cliente via chat, telefone e e-mail.  |
+| Requisitos Relacionados  | RF1: O sistema deve permitir que o cliente visualize uma lista de barbeiros e cabeleireiros. RF2: O sistema deve exibir a localização dos profissionais no mapa. RF3: O sistema deve permitir que o cliente visualize um portfólio de trabalhos realizados. RF4: O sistema deve permitir que o cliente agende, cancele e altere horários. RF5: O sistema deve enviar confirmações e notificações de agendamentos. RF6: O sistema deve oferecer suporte ao cliente via chat, telefone e e-mail.  |
 | Descrição Detalhada  | Este caso de uso descreve como um cliente pode utilizar o sistema de suporte ao cliente de uma empresa para agendar horários com barbeiros e cabeleireiros, obter informações sobre a localização dos profissionais e visualizar um pequeno portfólio dos trabalhos realizados.|
 | Pré-Condições  | OO cliente deve ter acesso à internet; O cliente deve possuir um dispositivo (computador, tablet ou smartphone) com um navegador web ou aplicativo móvel da empresa instalado; O barbeiro ou cabeleireiro deve estar cadastrado no sistema da empresa com suas informações atualizadas. |
 | Pós Condições de Sucesso | O cliente terá um horário agendado com o barbeiro ou cabeleireiro escolhido; O cliente saberá a localização exata do profissional; O cliente poderá visualizar um portfólio de trabalhos anteriores do barbeiro ou cabeleireiro.|
@@ -242,37 +231,24 @@ RF6: O sistema deve oferecer suporte ao cliente via chat, telefone e e-mail.  |
 | Atores Principais | Cliente |
 | Atores Secundários  | Barbeiro |
 | Gatilho  | O caso de uso é iniciado quando o cliente decide agendar um serviço com um barbeiro ou cabeleireiro utilizando o sistema de suporte ao cliente da empresa. Isso pode ser motivado por diversas situações, como a necessidade de um corte de cabelo, barba ou qualquer outro serviço oferecido pelos profissionais cadastrados na plataforma. |
-| Casos Incluídos  | UC001 : Agendamento de Serviço
-UC002 : Avaliação do Serviço
-UC003 :Cadastro de Barbeiro
-UC004 : Gerenciamento de Agenda
-UC005 :Pagamento de Serviço
-UC006 :Promoções e Descontos
-UC007 :Suporte ao Cliente|
+| Casos Incluídos  | UC001 : Agendamento de Serviço UC002 : Avaliação do Serviço UC003 :Cadastro de Barbeiro UC004 : Gerenciamento de Agenda UC005 :Pagamento de Serviço UC006 :Promoções e Descontos UC007 :Suporte ao Cliente|
 
 ## Fluxo Principal: O local para descrever cada um dos passos importantes na execução normal de um caso de uso
 
 | PASSO  | AÇÃO |
 | ------------- | ------------- |
 | 1.Acesso ao Sistema | 1.1 - O cliente acessa o sistema de suporte ao cliente através do website ou aplicativo móvel da empresa. |
-| 2.Seleção do Serviço | 2.1 - O cliente navega até a seção de barbeiros e cabeleireiros.
-2.2- O cliente seleciona o tipo de serviço desejado (ex.: corte de cabelo, barba, coloração).|
-| 3.Visualização de Profissionais | 3.1 - O sistema apresenta uma lista de barbeiros e cabeleireiros disponíveis.
-3.2- Cada profissional listado inclui informações básicas, localização e uma amostra do portfólio.|
+| 2.Seleção do Serviço | 2.1 - O cliente navega até a seção de barbeiros e cabeleireiros. 2.2- O cliente seleciona o tipo de serviço desejado (ex.: corte de cabelo, barba, coloração).|
+| 3.Visualização de Profissionais | 3.1 - O sistema apresenta uma lista de barbeiros e cabeleireiros disponíveis. 3.2- Cada profissional listado inclui informações básicas, localização e uma amostra do portfólio.|
 | 4.Escolha do Profissional | 4.1 - O cliente seleciona um barbeiro ou cabeleireiro específico para visualizar detalhes completos, incluindo o portfólio completo e avaliações de outros clientes. |
-| 5.Agendamento | 5.1 - O cliente escolhe uma data e hora disponíveis para o agendamento.
-5.2 - O cliente confirma o agendamento fornecendo informações adicionais necessárias (ex.: nome, contato).|
-| 6.Confirmação e Localização | 6.1 - O sistema confirma o agendamento e envia uma notificação por e-mail ou mensagem.
-6.2 - O sistema fornece a localização exata do barbeiro ou cabeleireiro, incluindo um mapa com direções.|
+| 5.Agendamento | 5.1 - O cliente escolhe uma data e hora disponíveis para o agendamento. 5.2 - O cliente confirma o agendamento fornecendo informações adicionais necessárias (ex.: nome, contato).|
+| 6.Confirmação e Localização | 6.1 - O sistema confirma o agendamento e envia uma notificação por e-mail ou mensagem. 6.2 - O sistema fornece a localização exata do barbeiro ou cabeleireiro, incluindo um mapa com direções.|
 | 7.Suporte ao Cliente | 7.1 - Se necessário, o cliente pode contatar o suporte ao cliente da empresa para assistência adicional via chat, telefone ou e-mail. |
 
 ## Fluxo Alternativo: Uma descrição de quaisquer passos alternativos aos descritos no Fluxo Principal.
 
 | PASSO  | AÇÃO |
 | ------------- | ------------- |
-| FA1.Cliente Deseja Cancelar/Alterar Agendamento | FA1.1 - O cliente acessa a seção de "Meus Agendamentos".
-FA1.2 - O cliente seleciona o agendamento que deseja cancelar ou alterar.
-FA1.3 - O sistema permite o cancelamento ou alteração, confirmando a nova data e hora, se aplicável.|
-| FA2.Profissional Indisponível | FA2.1 - Se o barbeiro ou cabeleireiro selecionado não estiver disponível na data escolhida, o sistema sugere alternativas.
-FA2.2 - O cliente pode escolher outro horário ou outro profissional.. |
+| FA1.Cliente Deseja Cancelar/Alterar Agendamento | FA1.1 - O cliente acessa a seção de "Meus Agendamentos". FA1.2 - O cliente seleciona o agendamento que deseja cancelar ou alterar. FA1.3 - O sistema permite o cancelamento ou alteração, confirmando a nova data e hora, se aplicável.|
+| FA2.Profissional Indisponível | FA2.1 - Se o barbeiro ou cabeleireiro selecionado não estiver disponível na data escolhida, o sistema sugere alternativas. FA2.2 - O cliente pode escolher outro horário ou outro profissional.. |
 

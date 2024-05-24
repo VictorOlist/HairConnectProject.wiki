@@ -115,11 +115,9 @@
 ### Caso 4
 | CAMPO  | DESCRIÇÃO |
 | ------------- | ------------- |
-| Requisitos Relacionados  | Requisito RS01  |
+| Requisitos Relacionados  | Requisito RS01|
 | Descrição Detalhada  | Este caso de uso descreve como o barbeiro gerencia sua agenda de compromissos através do aplicativo. Inclui funcionalidades de visualização de compromissos, adição de novos compromissos, edição e cancelamentos existentes, além de enviar notificações automáticas aos clientes.|
-| Pré-Condições  | O barbeiro deve estar autenticado no sistema.
-O sistema deve ter um calendário configurado com os horários de funcionamento do barbeiro.
-Clientes devem estar registrados no sistema para receber notificações e realizar agendamentos online.|
+| Pré-Condições  | O barbeiro deve estar autenticado no sistema. O sistema deve ter um calendário configurado com os horários de funcionamento do barbeiro. Clientes devem estar registrados no sistema para receber notificações e realizar agendamentos online.|
 | Pós Condições de Sucesso | O compromisso é adicionado, editado ou cancelado com sucesso na agenda do barbeiro.
 O cliente recebe uma notificação sobre a alteração no compromisso (se aplicável).
 A agenda do barbeiro é atualizada e refletida para visualização em tempo real.|

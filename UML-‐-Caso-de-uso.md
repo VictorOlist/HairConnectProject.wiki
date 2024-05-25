@@ -1,4 +1,6 @@
 # Diagrama UML - Caso de Uso
+![image](https://github.com/VictorOlist/HairConnectProject/assets/155631189/f284b7b0-1322-4b52-8eb4-7cfb513386d9)
+
 
 # Casos de uso detalhados
 

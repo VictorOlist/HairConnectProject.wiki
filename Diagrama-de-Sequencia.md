@@ -6,6 +6,7 @@
 # Diagrama de Sequencia - Cadastro de Barbeiro
 
 # Diagrama de Sequencia - Gerenciamento de Agenda
+![image](https://github.com/VictorOlist/HairConnectProject/assets/155631189/2f78bd04-4960-4a2a-aabb-16f362a6b104)
 
 # Diagrama de Sequencia - Pagamento
 ![sequencia_pagamento drawio](https://github.com/VictorOlist/HairConnectProject/assets/155631189/9f14b6b6-1f20-4569-8905-2cee1ee3db5b)

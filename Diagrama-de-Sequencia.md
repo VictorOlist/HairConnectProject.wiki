@@ -2,6 +2,7 @@
 ![image](https://github.com/VictorOlist/HairConnectProject/assets/155631189/8b7677e9-db0b-4c90-937e-054f68129a02)
 
 # Diagrama de Sequencia - Avaliação do Serviço
+![image](https://github.com/VictorOlist/HairConnectProject/assets/155631189/acacb278-0280-4b1e-a546-b7d15113b101)
 
 # Diagrama de Sequencia - Cadastro de Barbeiro
 
